@@ -1,0 +1,86 @@
+
+\chapter{Objective of the Experiment and Theoretical Background}
+
+\section{Objective}
+
+The objective of this experiment is to gain a deeper understanding of quantum phenomena by investigating analogous acoustic systems. Since both acoustic and quantum mechanical phenomena can be described using wave equations, sound waves provide an accessible way to study otherwise difficult-to-visualize quantum effects.
+
+In particular, the experiment investigates standing waves, resonance frequencies, the formation of band structures in periodic systems, and the modeling of atomic and molecular states using spherical acoustic resonators.
+
+\section{Theoretical Background}
+
+\subsection{Acoustic Waves and Quantum Mechanics}
+
+The analogy between sound waves and quantum mechanical systems originates from similarities in their mathematical descriptions. The propagation of sound waves in one dimension is described by the classical wave equation
+
+\begin{equation}
+    \frac{\partial^2 p(x,t)}{\partial t^2}
+    = c^2 \frac{\partial^2 p(x,t)}{\partial x^2},
+\end{equation}
+
+where $p(x,t)$ is the acoustic pressure and $c$ is the speed of sound. In comparison, a quantum mechanical particle is described by the Schrödinger equation
+
+\begin{equation}
+    i\hbar \frac{\partial \Psi(x,t)}{\partial t}
+    = -\frac{\hbar^2}{2m}
+    \frac{\partial^2 \Psi(x,t)}{\partial x^2}
+    + V(x)\Psi(x,t).
+\end{equation}
+
+Although these equations differ in their time dependence and physical interpretation, both lead to characteristic eigenfunctions and eigenvalues when appropriate boundary conditions are applied.
+
+For a tube of length $L$ with closed ends, standing acoustic waves occur at discrete resonance frequencies
+
+\begin{equation}
+    f_n = \frac{nc}{2L},
+    \qquad n=1,2,3,\ldots
+\end{equation}
+
+These resonances are analogous to the discrete energy eigenstates of a particle confined in a potential well. However, the acoustic dispersion relation $\omega=ck$ is linear, whereas the energy of a free quantum mechanical particle follows $E=\hbar^2 k^2/(2m)$.
+
+\subsection{Band Structures in Periodic Systems}
+
+In crystalline solids, electrons experience a spatially periodic potential. According to Bloch's theorem, their wavefunctions can be expressed as
+
+\begin{equation}
+    \Psi_k(x)=u_k(x)e^{ikx},
+    \qquad u_k(x+a)=u_k(x),
+\end{equation}
+
+where $a$ is the lattice constant. The periodicity gives rise to allowed energy bands separated by forbidden energy gaps.
+
+An analogous structure can be constructed using a tube divided into segments by apertures. Each segment acts as an individual resonator, while the aperture diameter determines the coupling strength between neighboring segments.
+
+When multiple resonators are coupled, their individual resonance frequencies split into several modes, forming acoustic frequency bands. The coupling strength influences the resulting band structure and can be varied experimentally by changing the aperture diameter.
+
+This setup illustrates both the nearly-free-electron approximation, which considers a weak periodic potential, and the tight-binding model, which describes weakly coupled localized states.
+
+\subsection{Spherical Resonators as Atomic Analogs}
+
+A spherical acoustic resonator can be used to model certain properties of the hydrogen atom. The acoustic pressure satisfies the Helmholtz equation
+
+\begin{equation}
+    \nabla^2 p(\mathbf{r})+
+    \frac{\omega^2}{c^2}p(\mathbf{r})=0.
+\end{equation}
+
+Using spherical coordinates, the pressure distribution can be separated into radial and angular components:
+
+\begin{equation}
+    p(r,\theta,\phi)
+    =f(r)Y_l^m(\theta,\phi),
+\end{equation}
+
+where $Y_l^m$ are the spherical harmonics. These angular functions also appear in the quantum mechanical description of hydrogen orbitals.
+
+The angular quantum numbers $l$ and $m$ therefore have the same mathematical meaning in both systems. However, the radial equations differ, so the acoustic resonance frequencies cannot be directly identified with the energy levels of hydrogen.
+
+In a spherically symmetric system, states with different magnetic quantum numbers $m$ are degenerate. Breaking the spherical symmetry by inserting spacer rings lifts this degeneracy and causes the resonance frequencies to split.
+
+\subsection{Coupled Resonators as Molecular Analogs}
+
+Two coupled spherical resonators can be used to model a homonuclear diatomic molecule, such as $\mathrm{H}_2^+$. The coupling between the spheres is controlled by the diameter of the connecting aperture, analogous to varying the interaction between two atoms.
+
+The acoustic modes can be formed by symmetric or antisymmetric superpositions of the individual resonator states. These correspond to molecular orbitals with different symmetries, commonly labeled as gerade ($g$) and ungerade ($u$).
+
+By investigating the resonance frequencies and relative phases in both spheres, the formation and properties of these molecular analogs can be studied experimentally.

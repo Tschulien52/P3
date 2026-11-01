@@ -1,0 +1,43 @@
+% Enter the information for the cover sheet in the empty braces below.
+\newcommand{\praktikum}{} % Advanced Physics Laboratory P3/P4:
+\newcommand{\gruppennummer}{} % Group number:
+\newcommand{\gruppentag}{} % Group session (Mo1, Mo2, Mi3):
+% Uncomment the correct position for the weekday/session on which you attend the laboratory course.
+\newcommand{\gruppentagposition}{10cm,22.8cm} % Mo1 session:
+%\newcommand{\gruppentagposition}{11.7cm,22.8cm} % Mo2 session:
+%\newcommand{\gruppentagposition}{13.3cm,22.8cm} % Mi3 session:
+\newcommand{\semester}{} % Semester:
+\newcommand{\versuch}{} % Experiment:
+\newcommand{\nameeins}{} % Name 1 (first and last name):
+\newcommand{\emaileins}{} % Email 1:
+\newcommand{\namezwei}{} % Name 2 (first and last name):
+\newcommand{\emailzwei}{} % Email 2:
+\newcommand{\assistent}{} % Teaching assistant:
+\newcommand{\durchfuehrungsdatum}{} % Date performed:
+\newcommand{\abgabedatum}{} % Report submission date:
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Nothing below this line needs to be filled in.
+\begin{tikzpicture}[remember picture,overlay]
+    \node at (current page.center) {\includegraphics[page=1]{include/Deckblatt.pdf}};
+    \begin{scope}[shift={(current page.south west)},every node/.style={anchor=base west}]
+        \node at (5.8cm,23.1cm){\Large{\gruppennummer}};% Group number
+        \node at (\gruppentagposition) {\scalebox{4}{{$\mathbf{\times}$}}};% Group session
+        \node at (16cm,23.1cm) {\Large{\semester}}; % Semester
+        \node at (4.8cm,21.2cm){\Large{\versuch}}; % Experiment
+        \node at (4.8cm,19.6cm){\Large{\nameeins\hspace{0.2222em}(\emaileins)}}; % Name 1
+        \node at (4.8cm,18.0cm){\Large{\namezwei\hspace{0.2222em}(\emailzwei)}}; % Name 2
+        \node at (4.8cm,16.3cm){\Large{\assistent}}; % Teaching assistant
+        \node at (7.2cm,14.6cm){\Large{\durchfuehrungsdatum}}; % Date performed
+        \node at (7.2cm,13.0cm){\Large{\abgabedatum}}; % Report submission date
+    \end{scope}
+\end{tikzpicture}
+% The following information is embedded in the PDF as metadata.
+% It is automatically generated from the values entered above.
+\hypersetup{
+  pdftitle    = {\praktikum\hspace{0.2222em}Report - \versuch},
+  pdfsubject  = {Report for experiment \versuch\hspace{0.2222em}performed on \durchfuehrungsdatum},
+  pdfauthor   = {\nameeins\hspace{0.2222em}and\hspace{0.2222em}\namezwei\hspace{0.2222em}(Group \gruppentag-\gruppennummer)},
+  pdfkeywords = {KIT, Physics, Laboratory, Report, \praktikum, \versuch, \semester, \nameeins, \namezwei},
+  pdfcreator  = {pdflatex},
+  pdfproducer = {LaTeX with hyperref}
+}

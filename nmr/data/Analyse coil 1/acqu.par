@@ -1,0 +1,7 @@
+z_shim = -14.14
+y_shim = 0.86
+x_shim = -2.28
+expName = "Analyse coil 1"
+dataDirectory = "C:\Users\labuser\Desktop\WS26\107"
+position = [681,625]
+experiment = "AnalyseCoil"
